@@ -45,7 +45,7 @@ jobs:
       - name: Verify vendored assets
         run: sha256sum --check static/vendor/VENDORED-ASSETS.sha256
       - name: Scan Python and explicitly inventoried front-end dependencies
-        uses: google/osv-scanner-action/osv-scanner-action@0e457b42d0120153c352875e9b758b1e5c58c7e5 # v2.7.1
+        uses: google/osv-scanner-action/osv-scanner-action@b063649de1d90608953d3544d68935524358a428 # v2.7.1
         with:
           scan-args: |-
             --recursive
